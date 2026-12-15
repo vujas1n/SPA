@@ -1,0 +1,712 @@
+strahinjavujasin@Strahinjas-MacBook-Air src % /Users/strahinjavujasin/Documents/Uni/SPA/lab/L01/bin/main.out
+Odaberi datoteku za ucitavanje: 
+1. Moodle fajl
+2. Test fajl
+1
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 4
+
+PREGLED I PRETRAGA
+
+1. Sve prijave
+2. Prijave na cekanju
+3. Zavrsene prijave
+4. Pretraga po ID-u
+0. Povratak
+Unesite opciju: 1
+
+SVE PRIJAVE
+ID: 1
+Ime: Marko Petrović
+Uredjaj: Laptop Lenovo ThinkPad
+Opis: Uređaj se ne uključuje
+Datum: 2026-10-12
+Hitnost: 10
+Status: na čekanju
+
+ID: 2
+Ime: Ana Jovanović
+Uredjaj: Štampač HP LaserJet
+Opis: Papir se zaglavljuje pri štampanju
+Datum: 2026-10-12
+Hitnost: 5
+Status: završena
+
+ID: 3
+Ime: Nikola Savić
+Uredjaj: Monitor Dell
+Opis: Slika povremeno treperi
+Datum: 2026-10-13
+Hitnost: 4
+Status: na čekanju
+
+ID: 4
+Ime: Jelena Kovačević
+Uredjaj: Desktop računar
+Opis: Računar se samostalno gasi
+Datum: 2026-10-13
+Hitnost: 9
+Status: na čekanju
+
+ID: 5
+Ime: Stefan Ilić
+Uredjaj: Mobilni telefon Samsung
+Opis: Baterija se brzo prazni
+Datum: 2026-10-14
+Hitnost: 3
+Status: završena
+
+ID: 6
+Ime: Milica Đurić
+Uredjaj: Ruter TP-Link
+Opis: Veza se prekida više puta dnevno
+Datum: 2026-10-14
+Hitnost: 8
+Status: na čekanju
+
+ID: 7
+Ime: Petar Lukić
+Uredjaj: Tastatura Logitech
+Opis: Pojedini tasteri ne reaguju
+Datum: 2026-10-15
+Hitnost: 2
+Status: na čekanju
+
+ID: 8
+Ime: Sara Babić
+Uredjaj: Laptop Acer
+Opis: Ventilator proizvodi jak zvuk
+Datum: 2026-10-15
+Hitnost: 6
+Status: na čekanju
+
+ID: 9
+Ime: Luka Stanković
+Uredjaj: Skener Canon
+Opis: Skener nije prepoznat na računaru
+Datum: 2026-10-16
+Hitnost: 4
+Status: završena
+
+ID: 10
+Ime: Ivana Radić
+Uredjaj: Projektor Epson
+Opis: Projektor se pregrijava i isključuje
+Datum: 2026-10-16
+Hitnost: 9
+Status: na čekanju
+
+ID: 11
+Ime: Miloš Vuković
+Uredjaj: Miš Logitech
+Opis: Točkić za pomjeranje ne radi
+Datum: 2026-10-19
+Hitnost: 1
+Status: na čekanju
+
+ID: 12
+Ime: Teodora Marić
+Uredjaj: Tablet Lenovo
+Opis: Ekran ne reaguje na dodir
+Datum: 2026-10-19
+Hitnost: 7
+Status: na čekanju
+
+ID: 13
+Ime: Filip Popović
+Uredjaj: Laptop HP
+Opis: Uređaj ne prepoznaje disk
+Datum: 2026-10-20
+Hitnost: 10
+Status: na čekanju
+
+ID: 14
+Ime: Marija Pavlović
+Uredjaj: Štampač Brother
+Opis: Otisak je blijed i neujednačen
+Datum: 2026-10-20
+Hitnost: 5
+Status: na čekanju
+
+ID: 15
+Ime: David Knežević
+Uredjaj: Monitor LG
+Opis: Ekran ostaje taman nakon uključivanja
+Datum: 2026-10-21
+Hitnost: 8
+Status: završena
+
+ID: 16
+Ime: Nina Todorović
+Uredjaj: Slušalice Sony
+Opis: Zvuk se čuje samo na jednoj strani
+Datum: 2026-10-21
+Hitnost: 2
+Status: na čekanju
+
+ID: 17
+Ime: Aleksandar Gajić
+Uredjaj: Desktop računar
+Opis: Operativni sistem se ne pokreće
+Datum: 2026-10-22
+Hitnost: 9
+Status: na čekanju
+
+ID: 18
+Ime: Sofija Božić
+Uredjaj: Veb kamera Logitech
+Opis: Slika je zamućena tokom poziva
+Datum: 2026-10-23
+Hitnost: 3
+Status: na čekanju
+
+ID: 19
+Ime: Nemanja Milićević
+Uredjaj: Ruter Asus
+Opis: Bežična mreža nije dostupna
+Datum: 2026-10-26
+Hitnost: 7
+Status: završena
+
+ID: 20
+Ime: Dunja Perić
+Uredjaj: Laptop Dell
+Opis: Baterija se ne puni
+Datum: 2026-10-26
+Hitnost: 6
+Status: na čekanju
+
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 3
+Stek je prazan.
+Nema obrada za ponistavanje.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 4
+
+PREGLED I PRETRAGA
+
+1. Sve prijave
+2. Prijave na cekanju
+3. Zavrsene prijave
+4. Pretraga po ID-u
+0. Povratak
+Unesite opciju: 4
+Unesite ID za pretragu: 1
+
+Prijava pronadjena:
+ID: 1
+Ime: Marko Petrović
+Uredjaj: Laptop Lenovo ThinkPad
+Opis: Uređaj se ne uključuje
+Datum: 2026-10-12
+Hitnost: 10
+Status: na čekanju
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 4
+
+PREGLED I PRETRAGA
+
+1. Sve prijave
+2. Prijave na cekanju
+3. Zavrsene prijave
+4. Pretraga po ID-u
+0. Povratak
+Unesite opciju: 4
+Unesite ID za pretragu: 999
+Prijava sa ID: 999 nije pronadjena.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 4
+
+PREGLED I PRETRAGA
+
+1. Sve prijave
+2. Prijave na cekanju
+3. Zavrsene prijave
+4. Pretraga po ID-u
+0. Povratak
+Unesite opciju: 2
+
+PRIJAVE NA CEKANJU
+ID: 1
+Ime: Marko Petrović
+Uredjaj: Laptop Lenovo ThinkPad
+Opis: Uređaj se ne uključuje
+Datum: 2026-10-12
+Hitnost: 10
+Status: na čekanju
+
+ID: 3
+Ime: Nikola Savić
+Uredjaj: Monitor Dell
+Opis: Slika povremeno treperi
+Datum: 2026-10-13
+Hitnost: 4
+Status: na čekanju
+
+ID: 4
+Ime: Jelena Kovačević
+Uredjaj: Desktop računar
+Opis: Računar se samostalno gasi
+Datum: 2026-10-13
+Hitnost: 9
+Status: na čekanju
+
+ID: 6
+Ime: Milica Đurić
+Uredjaj: Ruter TP-Link
+Opis: Veza se prekida više puta dnevno
+Datum: 2026-10-14
+Hitnost: 8
+Status: na čekanju
+
+ID: 7
+Ime: Petar Lukić
+Uredjaj: Tastatura Logitech
+Opis: Pojedini tasteri ne reaguju
+Datum: 2026-10-15
+Hitnost: 2
+Status: na čekanju
+
+ID: 8
+Ime: Sara Babić
+Uredjaj: Laptop Acer
+Opis: Ventilator proizvodi jak zvuk
+Datum: 2026-10-15
+Hitnost: 6
+Status: na čekanju
+
+ID: 10
+Ime: Ivana Radić
+Uredjaj: Projektor Epson
+Opis: Projektor se pregrijava i isključuje
+Datum: 2026-10-16
+Hitnost: 9
+Status: na čekanju
+
+ID: 11
+Ime: Miloš Vuković
+Uredjaj: Miš Logitech
+Opis: Točkić za pomjeranje ne radi
+Datum: 2026-10-19
+Hitnost: 1
+Status: na čekanju
+
+ID: 12
+Ime: Teodora Marić
+Uredjaj: Tablet Lenovo
+Opis: Ekran ne reaguje na dodir
+Datum: 2026-10-19
+Hitnost: 7
+Status: na čekanju
+
+ID: 13
+Ime: Filip Popović
+Uredjaj: Laptop HP
+Opis: Uređaj ne prepoznaje disk
+Datum: 2026-10-20
+Hitnost: 10
+Status: na čekanju
+
+ID: 14
+Ime: Marija Pavlović
+Uredjaj: Štampač Brother
+Opis: Otisak je blijed i neujednačen
+Datum: 2026-10-20
+Hitnost: 5
+Status: na čekanju
+
+ID: 16
+Ime: Nina Todorović
+Uredjaj: Slušalice Sony
+Opis: Zvuk se čuje samo na jednoj strani
+Datum: 2026-10-21
+Hitnost: 2
+Status: na čekanju
+
+ID: 17
+Ime: Aleksandar Gajić
+Uredjaj: Desktop računar
+Opis: Operativni sistem se ne pokreće
+Datum: 2026-10-22
+Hitnost: 9
+Status: na čekanju
+
+ID: 18
+Ime: Sofija Božić
+Uredjaj: Veb kamera Logitech
+Opis: Slika je zamućena tokom poziva
+Datum: 2026-10-23
+Hitnost: 3
+Status: na čekanju
+
+ID: 20
+Ime: Dunja Perić
+Uredjaj: Laptop Dell
+Opis: Baterija se ne puni
+Datum: 2026-10-26
+Hitnost: 6
+Status: na čekanju
+
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 4
+
+PREGLED I PRETRAGA
+
+1. Sve prijave
+2. Prijave na cekanju
+3. Zavrsene prijave
+4. Pretraga po ID-u
+0. Povratak
+Unesite opciju: 3
+
+ZAVRSENE PRIJAVE
+ID: 2
+Ime: Ana Jovanović
+Uredjaj: Štampač HP LaserJet
+Opis: Papir se zaglavljuje pri štampanju
+Datum: 2026-10-12
+Hitnost: 5
+Status: završena
+
+ID: 5
+Ime: Stefan Ilić
+Uredjaj: Mobilni telefon Samsung
+Opis: Baterija se brzo prazni
+Datum: 2026-10-14
+Hitnost: 3
+Status: završena
+
+ID: 9
+Ime: Luka Stanković
+Uredjaj: Skener Canon
+Opis: Skener nije prepoznat na računaru
+Datum: 2026-10-16
+Hitnost: 4
+Status: završena
+
+ID: 15
+Ime: David Knežević
+Uredjaj: Monitor LG
+Opis: Ekran ostaje taman nakon uključivanja
+Datum: 2026-10-21
+Hitnost: 8
+Status: završena
+
+ID: 19
+Ime: Nemanja Milićević
+Uredjaj: Ruter Asus
+Opis: Bežična mreža nije dostupna
+Datum: 2026-10-26
+Hitnost: 7
+Status: završena
+
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 2
+Obrada prijave:
+ID: 1
+Prijava ID:1 obradjena i premjestena u zavrsene.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 2
+Obrada prijave:
+ID: 13
+Prijava ID:13 obradjena i premjestena u zavrsene.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 2
+Obrada prijave:
+ID: 4
+Prijava ID:4 obradjena i premjestena u zavrsene.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 3
+Obrada prijave ID:4 ponistena i vracena u red.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 4
+
+PREGLED I PRETRAGA
+
+1. Sve prijave
+2. Prijave na cekanju
+3. Zavrsene prijave
+4. Pretraga po ID-u
+0. Povratak
+Unesite opciju: 4
+Unesite ID za pretragu: 4
+
+Prijava pronadjena:
+ID: 4
+Ime: Jelena Kovačević
+Uredjaj: Desktop računar
+Opis: Računar se samostalno gasi
+Datum: 2026-10-13
+Hitnost: 9
+Status: na čekanju
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 2
+Obrada prijave:
+ID: 4
+Prijava ID:4 obradjena i premjestena u zavrsene.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 1
+Unesite ime: David Milanovic
+Unesite uredjaj: Laptop Dell XPS
+Unesite opis: Ne radi ekran
+Unesite datum (gggg-mm-dd): 2026-11-07
+Unesite hitnost (1-10): 15
+Hitnost mora biti izmedju 1 i 10. Pokusajte ponovo: 8
+Prijava uspjesno dodata.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 5
+Unesite pocetni datum (gggg-mm-dd): 2026-10-12
+Unesite krajnji datum (gggg-mm-dd): 2026-10-20
+
+PRIJAVE IZMEDJU DATUMA 2026-10-12 i 2026-10-20
+ID: 1
+Ime: Marko Petrović
+Uredjaj: Laptop Lenovo ThinkPad
+Opis: Uređaj se ne uključuje
+Datum: 2026-10-12
+Hitnost: 10
+Status: završena
+
+ID: 2
+Ime: Ana Jovanović
+Uredjaj: Štampač HP LaserJet
+Opis: Papir se zaglavljuje pri štampanju
+Datum: 2026-10-12
+Hitnost: 5
+Status: završena
+
+ID: 3
+Ime: Nikola Savić
+Uredjaj: Monitor Dell
+Opis: Slika povremeno treperi
+Datum: 2026-10-13
+Hitnost: 4
+Status: na čekanju
+
+ID: 4
+Ime: Jelena Kovačević
+Uredjaj: Desktop računar
+Opis: Računar se samostalno gasi
+Datum: 2026-10-13
+Hitnost: 9
+Status: završena
+
+ID: 5
+Ime: Stefan Ilić
+Uredjaj: Mobilni telefon Samsung
+Opis: Baterija se brzo prazni
+Datum: 2026-10-14
+Hitnost: 3
+Status: završena
+
+ID: 6
+Ime: Milica Đurić
+Uredjaj: Ruter TP-Link
+Opis: Veza se prekida više puta dnevno
+Datum: 2026-10-14
+Hitnost: 8
+Status: na čekanju
+
+ID: 7
+Ime: Petar Lukić
+Uredjaj: Tastatura Logitech
+Opis: Pojedini tasteri ne reaguju
+Datum: 2026-10-15
+Hitnost: 2
+Status: na čekanju
+
+ID: 8
+Ime: Sara Babić
+Uredjaj: Laptop Acer
+Opis: Ventilator proizvodi jak zvuk
+Datum: 2026-10-15
+Hitnost: 6
+Status: na čekanju
+
+ID: 9
+Ime: Luka Stanković
+Uredjaj: Skener Canon
+Opis: Skener nije prepoznat na računaru
+Datum: 2026-10-16
+Hitnost: 4
+Status: završena
+
+ID: 10
+Ime: Ivana Radić
+Uredjaj: Projektor Epson
+Opis: Projektor se pregrijava i isključuje
+Datum: 2026-10-16
+Hitnost: 9
+Status: na čekanju
+
+ID: 11
+Ime: Miloš Vuković
+Uredjaj: Miš Logitech
+Opis: Točkić za pomjeranje ne radi
+Datum: 2026-10-19
+Hitnost: 1
+Status: na čekanju
+
+ID: 12
+Ime: Teodora Marić
+Uredjaj: Tablet Lenovo
+Opis: Ekran ne reaguje na dodir
+Datum: 2026-10-19
+Hitnost: 7
+Status: na čekanju
+
+ID: 13
+Ime: Filip Popović
+Uredjaj: Laptop HP
+Opis: Uređaj ne prepoznaje disk
+Datum: 2026-10-20
+Hitnost: 10
+Status: završena
+
+ID: 14
+Ime: Marija Pavlović
+Uredjaj: Štampač Brother
+Opis: Otisak je blijed i neujednačen
+Datum: 2026-10-20
+Hitnost: 5
+Status: na čekanju
+
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 0
+Podaci sacuvani.
+strahinjavujasin@Strahinjas-MacBook-Air src % 

@@ -1,0 +1,14 @@
+1;Strahinja Vujasin;Laptop MacBook Air;Touchpad ne reaguje;2026-11-07;10;završena
+2;Luka Pančić;Laptop Gigabyte Gaming 16;SSD greška (stavio ga u S3 sleep);2026-10-11;10;završena
+3;Marko Marković;Telefon Google Pixel 9;Mikrofon ne radi;2026-09-08;7;završena
+4;Nikola Jovanovic;Telefon Xiaomi;Kamera ne radi;2026-10-15;7;na čekanju
+5;Ana Petrovic;Laptop Acer;Tastatura ne reaguje;2026-10-12;9;na čekanju
+6;Vladimir Ilic;Monitor Samsung;Ekran treperi;2026-10-14;4;završena
+7;Jelena Nikolic;Ruter Huawei;Wi-Fi signal je slab;2026-10-12;9;na čekanju
+8;Stefan Pavlovic;Tablet Lenovo;Ekran je napukao;2026-10-18;10;završena
+9;Milica Stojanovic;Telefon Nokia;Baterija se ne puni;2026-10-16;3;na čekanju
+10;Dusan Markovic;Stampac Canon;Ne stampa dokumente;2026-10-14;7;na čekanju
+11;Tamara Djordjevic;Mis Logitech;Kursor se pomijera nasumicno;2026-10-19;2;završena
+12;Milan Simic;Laptop Dell;Ventilator je glasan;2026-10-17;10;završena
+13;Katarina Milosevic;Slusalice Sony;Nema zvuka u lijevoj slusalici;2026-10-12;5;na čekanju
+14;Dejan Dejanovic;Telefon iPhone 12;Baterija se nadula;2026-11-06;10;završena

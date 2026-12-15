@@ -1,0 +1,553 @@
+strahinjavujasin@Strahinjas-MacBook-Air src % /Users/strahinjavujasin/Documents/Uni/SPA/lab/L01/bin/main.out
+Odaberi datoteku za ucitavanje: 
+1. Moodle fajl
+2. Test fajl
+2
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 4
+
+PREGLED I PRETRAGA
+
+1. Sve prijave
+2. Prijave na cekanju
+3. Zavrsene prijave
+4. Pretraga po ID-u
+0. Povratak
+Unesite opciju: 1
+
+SVE PRIJAVE
+ID: 1
+Ime: Strahinja Vujasin
+Uredjaj: Laptop MacBook Air
+Opis: Touchpad ne reaguje
+Datum: 2026-11-07
+Hitnost: 10
+Status: na čekanju
+
+ID: 2
+Ime: Luka Pančić
+Uredjaj: Laptop Gigabyte Gaming 16
+Opis: SSD greška (stavio ga u S3 sleep)
+Datum: 2026-10-11
+Hitnost: 10
+Status: završena
+
+ID: 3
+Ime: Marko Marković
+Uredjaj: Telefon Google Pixel 9
+Opis: Mikrofon ne radi
+Datum: 2026-09-08
+Hitnost: 7
+Status: završena
+
+ID: 4
+Ime: Nikola Jovanovic
+Uredjaj: Telefon Xiaomi
+Opis: Kamera ne radi
+Datum: 2026-10-15
+Hitnost: 7
+Status: na čekanju
+
+ID: 5
+Ime: Ana Petrovic
+Uredjaj: Laptop Acer
+Opis: Tastatura ne reaguje
+Datum: 2026-10-12
+Hitnost: 9
+Status: na čekanju
+
+ID: 6
+Ime: Vladimir Ilic
+Uredjaj: Monitor Samsung
+Opis: Ekran treperi
+Datum: 2026-10-14
+Hitnost: 4
+Status: završena
+
+ID: 7
+Ime: Jelena Nikolic
+Uredjaj: Ruter Huawei
+Opis: Wi-Fi signal je slab
+Datum: 2026-10-12
+Hitnost: 9
+Status: na čekanju
+
+ID: 8
+Ime: Stefan Pavlovic
+Uredjaj: Tablet Lenovo
+Opis: Ekran je napukao
+Datum: 2026-10-18
+Hitnost: 10
+Status: na čekanju
+
+ID: 9
+Ime: Milica Stojanovic
+Uredjaj: Telefon Nokia
+Opis: Baterija se ne puni
+Datum: 2026-10-16
+Hitnost: 3
+Status: na čekanju
+
+ID: 10
+Ime: Dusan Markovic
+Uredjaj: Stampac Canon
+Opis: Ne stampa dokumente
+Datum: 2026-10-14
+Hitnost: 7
+Status: na čekanju
+
+ID: 11
+Ime: Tamara Djordjevic
+Uredjaj: Mis Logitech
+Opis: Kursor se pomijera nasumicno
+Datum: 2026-10-19
+Hitnost: 2
+Status: završena
+
+ID: 12
+Ime: Milan Simic
+Uredjaj: Laptop Dell
+Opis: Ventilator je glasan
+Datum: 2026-10-17
+Hitnost: 10
+Status: na čekanju
+
+ID: 13
+Ime: Katarina Milosevic
+Uredjaj: Slusalice Sony
+Opis: Nema zvuka u lijevoj slusalici
+Datum: 2026-10-12
+Hitnost: 5
+Status: na čekanju
+
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 4
+
+PREGLED I PRETRAGA
+
+1. Sve prijave
+2. Prijave na cekanju
+3. Zavrsene prijave
+4. Pretraga po ID-u
+0. Povratak
+Unesite opciju: 4
+Unesite ID za pretragu: 5
+
+Prijava pronadjena:
+ID: 5
+Ime: Ana Petrovic
+Uredjaj: Laptop Acer
+Opis: Tastatura ne reaguje
+Datum: 2026-10-12
+Hitnost: 9
+Status: na čekanju
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 4
+
+PREGLED I PRETRAGA
+
+1. Sve prijave
+2. Prijave na cekanju
+3. Zavrsene prijave
+4. Pretraga po ID-u
+0. Povratak
+Unesite opciju: 4
+Unesite ID za pretragu: 99
+Prijava sa ID: 99 nije pronadjena.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 4
+
+PREGLED I PRETRAGA
+
+1. Sve prijave
+2. Prijave na cekanju
+3. Zavrsene prijave
+4. Pretraga po ID-u
+0. Povratak
+Unesite opciju: 2
+
+PRIJAVE NA CEKANJU
+ID: 1
+Ime: Strahinja Vujasin
+Uredjaj: Laptop MacBook Air
+Opis: Touchpad ne reaguje
+Datum: 2026-11-07
+Hitnost: 10
+Status: na čekanju
+
+ID: 4
+Ime: Nikola Jovanovic
+Uredjaj: Telefon Xiaomi
+Opis: Kamera ne radi
+Datum: 2026-10-15
+Hitnost: 7
+Status: na čekanju
+
+ID: 5
+Ime: Ana Petrovic
+Uredjaj: Laptop Acer
+Opis: Tastatura ne reaguje
+Datum: 2026-10-12
+Hitnost: 9
+Status: na čekanju
+
+ID: 7
+Ime: Jelena Nikolic
+Uredjaj: Ruter Huawei
+Opis: Wi-Fi signal je slab
+Datum: 2026-10-12
+Hitnost: 9
+Status: na čekanju
+
+ID: 8
+Ime: Stefan Pavlovic
+Uredjaj: Tablet Lenovo
+Opis: Ekran je napukao
+Datum: 2026-10-18
+Hitnost: 10
+Status: na čekanju
+
+ID: 9
+Ime: Milica Stojanovic
+Uredjaj: Telefon Nokia
+Opis: Baterija se ne puni
+Datum: 2026-10-16
+Hitnost: 3
+Status: na čekanju
+
+ID: 10
+Ime: Dusan Markovic
+Uredjaj: Stampac Canon
+Opis: Ne stampa dokumente
+Datum: 2026-10-14
+Hitnost: 7
+Status: na čekanju
+
+ID: 12
+Ime: Milan Simic
+Uredjaj: Laptop Dell
+Opis: Ventilator je glasan
+Datum: 2026-10-17
+Hitnost: 10
+Status: na čekanju
+
+ID: 13
+Ime: Katarina Milosevic
+Uredjaj: Slusalice Sony
+Opis: Nema zvuka u lijevoj slusalici
+Datum: 2026-10-12
+Hitnost: 5
+Status: na čekanju
+
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 4
+
+PREGLED I PRETRAGA
+
+1. Sve prijave
+2. Prijave na cekanju
+3. Zavrsene prijave
+4. Pretraga po ID-u
+0. Povratak
+Unesite opciju: 3
+
+ZAVRSENE PRIJAVE
+ID: 2
+Ime: Luka Pančić
+Uredjaj: Laptop Gigabyte Gaming 16
+Opis: SSD greška (stavio ga u S3 sleep)
+Datum: 2026-10-11
+Hitnost: 10
+Status: završena
+
+ID: 3
+Ime: Marko Marković
+Uredjaj: Telefon Google Pixel 9
+Opis: Mikrofon ne radi
+Datum: 2026-09-08
+Hitnost: 7
+Status: završena
+
+ID: 6
+Ime: Vladimir Ilic
+Uredjaj: Monitor Samsung
+Opis: Ekran treperi
+Datum: 2026-10-14
+Hitnost: 4
+Status: završena
+
+ID: 11
+Ime: Tamara Djordjevic
+Uredjaj: Mis Logitech
+Opis: Kursor se pomijera nasumicno
+Datum: 2026-10-19
+Hitnost: 2
+Status: završena
+
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 2
+Obrada prijave:
+ID: 12
+Prijava ID:12 obradjena i premjestena u zavrsene.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 2
+Obrada prijave:
+ID: 8
+Prijava ID:8 obradjena i premjestena u zavrsene.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 2
+Obrada prijave:
+ID: 1
+Prijava ID:1 obradjena i premjestena u zavrsene.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 3
+Obrada prijave ID:1 ponistena i vracena u red.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 4
+
+PREGLED I PRETRAGA
+
+1. Sve prijave
+2. Prijave na cekanju
+3. Zavrsene prijave
+4. Pretraga po ID-u
+0. Povratak
+Unesite opciju: 4
+Unesite ID za pretragu: 2
+
+Prijava pronadjena:
+ID: 2
+Ime: Luka Pančić
+Uredjaj: Laptop Gigabyte Gaming 16
+Opis: SSD greška (stavio ga u S3 sleep)
+Datum: 2026-10-11
+Hitnost: 10
+Status: završena
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 2
+Obrada prijave:
+ID: 1
+Prijava ID:1 obradjena i premjestena u zavrsene.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 1
+Unesite ime: Dejan Dejanovic
+Unesite uredjaj: Telefon iPhone 12
+Unesite opis: Baterija se nadula
+Unesite datum (gggg-mm-dd): 2026-11-06
+Unesite hitnost (1-10): 10
+Prijava uspjesno dodata.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 5
+Unesite pocetni datum (gggg-mm-dd): 2026-10-12
+Unesite krajnji datum (gggg-mm-dd): 2026-10-15
+
+PRIJAVE IZMEDJU DATUMA 2026-10-12 i 2026-10-15
+ID: 5
+Ime: Ana Petrovic
+Uredjaj: Laptop Acer
+Opis: Tastatura ne reaguje
+Datum: 2026-10-12
+Hitnost: 9
+Status: na čekanju
+
+ID: 7
+Ime: Jelena Nikolic
+Uredjaj: Ruter Huawei
+Opis: Wi-Fi signal je slab
+Datum: 2026-10-12
+Hitnost: 9
+Status: na čekanju
+
+ID: 13
+Ime: Katarina Milosevic
+Uredjaj: Slusalice Sony
+Opis: Nema zvuka u lijevoj slusalici
+Datum: 2026-10-12
+Hitnost: 5
+Status: na čekanju
+
+ID: 6
+Ime: Vladimir Ilic
+Uredjaj: Monitor Samsung
+Opis: Ekran treperi
+Datum: 2026-10-14
+Hitnost: 4
+Status: završena
+
+ID: 10
+Ime: Dusan Markovic
+Uredjaj: Stampac Canon
+Opis: Ne stampa dokumente
+Datum: 2026-10-14
+Hitnost: 7
+Status: na čekanju
+
+ID: 4
+Ime: Nikola Jovanovic
+Uredjaj: Telefon Xiaomi
+Opis: Kamera ne radi
+Datum: 2026-10-15
+Hitnost: 7
+Status: na čekanju
+
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 0
+Podaci sacuvani.
+strahinjavujasin@Strahinjas-MacBook-Air src % /Users/strahinjavujasin/Documents/Uni/SPA/lab/L01/bin/main.out
+Odaberi datoteku za ucitavanje: 
+1. Moodle fajl
+2. Test fajl
+2
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 2
+Obrada prijave:
+ID: 14
+Prijava ID:14 obradjena i premjestena u zavrsene.
+
+SERVIS
+
+1. Dodavanje prijave
+2. Obrada naredne prijave
+3. Ponistavanje obrade
+4. Pregled i pretraga
+5. Filtriranje prema datumima
+0. Izlaz
+
+Unesite opciju: 0
+Podaci sacuvani.
+strahinjavujasin@Strahinjas-MacBook-Air src % 
