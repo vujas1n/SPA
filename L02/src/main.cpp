@@ -48,6 +48,8 @@ int main() {
     fputs("DFS STABLO\n", rez);
     mreza.ispisiStablo(stdout);
     mreza.ispisiStablo(rez);
+    fputs("\n", stdout);
+    fputs("\n", rez);
     mreza.ispisiMostove(stdout);
     mreza.ispisiMostove(rez);
 
@@ -64,6 +66,8 @@ int main() {
         brojac[ishod]++;
     }
 
+    fprintf(stdout, "\n");
+    fprintf(rez, "\n");
     fprintf(stdout, "Ukupno: prekid %d, bez prekida %d, cijev ne postoji %d.\n",
             brojac[2], brojac[1], brojac[0]);
     fprintf(rez, "Ukupno: prekid %d, bez prekida %d, cijev ne postoji %d.\n",
