@@ -48,6 +48,8 @@ int main() {
     fputs("DFS STABLO\n", rez);
     mreza.ispisiStablo(stdout);
     mreza.ispisiStablo(rez);
+    mreza.ispisiMostove(stdout);
+    mreza.ispisiMostove(rez);
 
     // upiti
     int q = 0;

@@ -38,5 +38,21 @@ class Mreza {
             ispisiStabloRekurzivno(rezervoar, 0, out);
         }
 
+        void ispisiMostove(FILE *out) const {
+            bool prvi = true;
+            fprintf(out, "Mostovi: ");
+            for (int d = 0; d < brcv; d++) {
+                int p = cvorovi[d].roditelj;
+                if (p == -1) continue;                      // korijen nema cijev prema roditelju
+                if (cvorovi[d].low > cvorovi[p].tin) {
+                    if (!prvi) fprintf(out, ", ");
+                    fprintf(out, "%d-%d", p, d);
+                    prvi = false;
+                }
+            }
+            if (prvi) fprintf(out, "nema");
+            fprintf(out, "\n");
+        }
+
         Mreza &operator=(const Mreza &other) = delete;
 };
