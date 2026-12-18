@@ -54,5 +54,9 @@ public:
         }
     }
 
+    void clear() {
+        len = 0;
+    }
+
     DynArray &operator=(const DynArray &other) = delete;
 };

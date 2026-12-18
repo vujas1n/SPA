@@ -1,6 +1,7 @@
 #pragma once
 #include "Cvor.h"
 #include <cstdio>
+#include <algorithm>
 class Mreza {
     private:
         int brcv;                   //broj cvorova
@@ -9,26 +10,33 @@ class Mreza {
         Cvor* cvorovi;              //pokazivac na niz cvorova
         DynArray<int> redoslijed;   //redoslijed cvorova u kojima se nalaze rezervoari
         int sat = 0;                //brojac vremena za dfs
+
+        void dfs(int u, int p);
+
+        void ispisiStabloRekurzivno(int u, int dubina, FILE *out) const {
+            for(int i=0; i<dubina; i++) fprintf(out, "  ");
+            if(dubina==0) fprintf(out, "%d (rezervoar)\n", u);
+            else fprintf(out, "%d\n", u);
+
+            for(int v=0; v<brcv; v++)
+                if(cvorovi[v].roditelj == u)
+                    ispisiStabloRekurzivno(v, dubina+1, out);
+        }
     public:
         Mreza();
+        Mreza(const Mreza &other) = delete;
         ~Mreza();
 
         bool ucitajMrezu(FILE *f);
         bool ucitajDomacinstva(FILE *f);
 
-        void dfs(int u, int p);
+        void izracunaj();
 
-        void ispisiDomacinstva() const {
-            for (int i = 0; i < brcv; i++)
-                std::cout << i << ": " << cvorovi[i].domacinstva << std::endl;
+        int obradiUpit(int u, int v, FILE *f) const;
+
+        void ispisiStablo(FILE *out) const {
+            ispisiStabloRekurzivno(rezervoar, 0, out);
         }
 
-        void ispisiSusjede() const {
-            for (int i = 0; i < brcv; i++) {
-                std::cout << i << ":";
-                for (int j = 0; j < cvorovi[i].susjedi.size(); j++)
-                    std::cout << " " << cvorovi[i].susjedi.at(j);
-                std::cout << std::endl;
-            }
-        }
+        Mreza &operator=(const Mreza &other) = delete;
 };
