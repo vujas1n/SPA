@@ -3,12 +3,12 @@
 #include <cstdio>
 class Mreza {
     private:
-        int brcv;
-        int brcij;
-        int rezervoar;
-        Cvor* cvorovi;
-        DynArray<int> redoslijed;
-        int sat = 0;
+        int brcv;                   //broj cvorova
+        int brcij;                  //broj cijevi
+        int rezervoar;              //indeks cvorova u kojem se nalazi rezervoar
+        Cvor* cvorovi;              //pokazivac na niz cvorova
+        DynArray<int> redoslijed;   //redoslijed cvorova u kojima se nalaze rezervoari
+        int sat = 0;                //brojac vremena za dfs
     public:
         Mreza();
         ~Mreza();
@@ -16,7 +16,7 @@ class Mreza {
         bool ucitajMrezu(FILE *f);
         bool ucitajDomacinstva(FILE *f);
 
-        void dfs();
+        void dfs(int u, int p);
 
         void ispisiDomacinstva() const {
             for (int i = 0; i < brcv; i++)

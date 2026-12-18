@@ -17,7 +17,7 @@ public:
         delete[] elem;
     }
 
-    void add(const T &val) {
+    void add(const T &val) {                            //dodavanje s prosirenjem
         if (len >= cap) {
             cap ? cap *= 2 : cap = 1;
             T *novi = new T[cap];
